@@ -1,0 +1,59 @@
+
+[
+  {
+    "id": 1,
+    "name": "Baaf",
+    "artist": "Sujan Chapagain & Bidhya Tiwari",
+    "releaseDate": "2023-01-20",
+    "link": "https://www.youtube.com/watch?v=HAdCFPx-sk0&list=RDHAdCFPx-sk0&start_radio=1",
+    "photo": "https://i.scdn.co/image/ab67616d0000b273bd5041d049ae5e1f3a324fab"
+  },
+  {
+    "id": 2,
+    "name": "Samarpan",
+    "artist": "Sabin Rai & The Pharaoh",
+    "releaseDate": "2020-09-09",
+    "link": "https://www.youtube.com/watch?v=8jbbH9KYKG8&list=RD8jbbH9KYKG8&start_radio=1",
+    "photo": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/84/1b/90841bb6-762c-15e7-bcc8-8a74f5c35844/artwork.jpg/3000x3000bb.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Hawa Jastai",
+    "artist": "John Chamling Rai",
+    "releaseDate": "2023-06-30",
+    "link": "https://www.youtube.com/watch?v=K_XcqhPtmzo&list=RDK_XcqhPtmzo&start_radio=1",
+    "photo": "https://img.youtube.com/vi/K_XcqhPtmzo/hqdefault.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Farkanna Hola",
+    "artist": "John Chamling Rai",
+    "releaseDate": "2024-07-11",
+    "link": "https://www.youtube.com/watch?v=i6bI8MRkxBc&list=RDi6bI8MRkxBc&start_radio=1",
+    "photo": "https://i.audiomack.com/JajbinLimbu/6158c06e4f.webp?width=1200"
+  },
+  {
+    "id": 5,
+    "name": "Vanana Matra",
+    "artist": "John Chamling Rai",
+    "releaseDate": "2024-07-11",
+    "link": "https://www.youtube.com/watch?v=nllHz0Fppdg&list=RDnllHz0Fppdg&start_radio=1",
+    "photo": "https://i.audiomack.com/JajbinLimbu/e01025f085.webp?width=1200"
+  },
+  {
+    "id": 6,
+    "name": "K Garu",
+    "artist": "John Chamling Rai",
+    "releaseDate": "2024-07-29",
+    "link": "https://www.youtube.com/watch?v=fGF10RLUm1U&list=RDfGF10RLUm1U&start_radio=1",
+    "photo": "https://i.audiomack.com/JajbinLimbu/3f0ae3c0fa.webp?width=1200"
+  },
+  {
+    "id": 7,
+    "name": "Parkhi Rahechu",
+    "artist": "John Chamling Rai",
+    "releaseDate": "2025-06-26",
+    "link": "https://www.youtube.com/watch?v=Ye8NxLnh8qE&list=RDYe8NxLnh8qE&start_radio=1",
+    "photo": "https://i.audiomack.com/JajbinLimbu/bd95d9ad29.webp?width=1200"
+  }
+]
